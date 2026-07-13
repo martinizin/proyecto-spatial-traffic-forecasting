@@ -1,0 +1,16 @@
+# Proyecto Final IA II — requirements
+# Notebook:
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+shapely>=2.0
+statsmodels>=0.14
+pmdarima>=2.0
+prophet>=1.1
+tensorflow>=2.15
+ruptures>=1.1
+folium>=0.15
+# App:
+streamlit>=1.35

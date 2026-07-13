@@ -1,0 +1,6 @@
+README_ENTREGA.md
+results/
+.streamlit/
+.venv/
+__pycache__/
+*.pyc
